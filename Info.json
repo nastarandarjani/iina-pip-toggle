@@ -1,0 +1,9 @@
+{
+    "name": "PiP Toggle",
+    "author": {
+        "name": "Nastaran Darjani"
+    },
+    "identifier": "com.user.piptoggle",
+    "version": "1.0.0",
+    "entry": "index.js"
+}
